@@ -48,12 +48,12 @@ Using structures and vectors makes the implementation simple, organized, and fle
 
 ```text
 arff-file-processing/
-    │
-    ├── contact-lenses.arff    # Contact lenses dataset
-    ├── main.cpp               # C++ source code implementing the ID3 algorithm
-    ├── README.md              # Project description and instructions
-    ├── restaurant.arff        # Restaurant dataset
-    └── weather.nominal.arff   # Weather dataset
+│
+├── contact-lenses.arff    # Contact lenses dataset
+├── main.cpp               # C++ source code for ARFF file parsing
+├── README.md              # Project description and instructions
+├── restaurant.arff        # Restaurant dataset
+└── weather.nominal.arff   # Weather dataset
 ```
 
 ### Requirements
